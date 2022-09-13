@@ -43,7 +43,22 @@ Personal perspectives from Jiaao:
 
 5. Additional remarks on the third point:
 
-    The first document above clearly puts forward that old people should be encouraged to participate in social activities.
+    a. The first document above clearly puts forward that old people should be encouraged to participate in social activities.
 
-    The second paper above did not explicitly mention it, but according to the second point, it can be extended that we need to enhance 
-    their interaction with others, so as to emphasize the necessity of matching user videos with our app
+    b. The second paper above did not explicitly mention it, but according to the second point, it can be extended that we need to enhance 
+    their interaction with others, so as to emphasize the necessity of matching user videos with our app.
+
+6. Additional remarks on the fourth point:
+
+    a. Today's more convenient transportation means that the younger generation are more likely to leave home to work in another place, and 
+    thus spend less time with the older generation (link # 1).
+    
+    b. The diversification of communication equipment makes the current communication more on the Internet. However, the elderly are 
+    generally slow in their adaptability and acceptance of technology, and the backward communication mode may enhance the sense of 
+    loneliness caused by social isolation
+    
+    c. b can also be used to explain the decline in community cohesion caused by the shift of the main social mode from offline to online
+    
+    d. It can draw out the problems existing in the use of technology by the older generation, so as to highlight our design space for the 
+    target audience (simple interface, specially designed large-size text font for the elderly, voice input etc.). The main points are 
+    simple, effective and easy to do.
