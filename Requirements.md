@@ -1,4 +1,4 @@
-# Design for different user preferences/goals
+# Main Feature
 ## VR recipe
 * VR cooking simulator allows seniors to learn and practice
 * For users who want to both cook and learn
