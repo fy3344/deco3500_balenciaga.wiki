@@ -43,6 +43,7 @@ Personal perspectives from Jiaao:
 
 5. Additional remarks on the third point:
 
-The first document above clearly puts forward that old people should be encouraged to participate in social activities.
+    The first document above clearly puts forward that old people should be encouraged to participate in social activities.
 
-The second paper above did not explicitly mention it, but according to the second point, it can be extended that we need to enhance their interaction with others, so as to emphasize the necessity of matching user videos with our app
+    The second paper above did not explicitly mention it, but according to the second point, it can be extended that we need to enhance 
+    their interaction with others, so as to emphasize the necessity of matching user videos with our app
