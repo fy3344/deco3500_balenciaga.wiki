@@ -1,6 +1,30 @@
-1.Elderly hard to read
+> Elderly hard to read
 
 a. Source: https://www.sciencedaily.com/releases/2012/11/121122095305.htm
 
 b. Perspective: As people age, the lenses of their eyes deteriorate making them difficult to read. This greatly affects the process by which older people acquire education and knowledge. Therefore, recipe teaching limited to text alone cannot provide much help for all older age groups.
+
+> VR Technology used for elderly
+
+a. Source: https://ieeexplore.ieee.org/abstract/document/8285645
+
+b. Perspective: VR technology provides a richer sensory experience for the elderly and makes up for their lack of movement interaction.
+
+> Elderly loneliness-related research
+
+1. Existence of chronic diseases and physical handicaps, regular use of medication, lack of hobbies and living with spouse increased loneliness. In order to increase life quality of the aged population and psychological well-being of the elderly, social support systems must be taken into account and the elderly should be encouraged to participate in social activities.
+
+Source: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4450013/
+
+2. Elderly population is faced with numerous physical, psychological and social role changes that challenge their sense of self and capacity to live happily. Many people experience loneliness and depression in old age, either as a result of living alone or due to lack of close family ties and reduced connections with their culture of origin, which results in an inability to actively participate in community activities. With advancing age, it is inevitable that people lose connection with their friendship networks and that they find it more difficult to initiate new friendships and to belong to new networks.
+
+Source: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3016701/
+
+3. 50% of individuals aged over 60 are at risk of social isolation and one-third will experience some degree of loneliness later in life. 
+Risk factors for loneliness and social isolation among older people include: family dispersal, decreased mobility and income, loss of loved ones, and poor health. It is thought that societal change including reduced inter-generational living, greater geographical mobility and less cohesive communities have also contributed to higher levels of loneliness in the older population.
+
+Source: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4450013/
+
+4. Loneliness and social isolation have been shown to significantly impact older adults, both physically and emotionally. Areas of the older adult’s life that can be negatively affected when the individual is experiencing loneliness and/or social isolation. The long-term (greater than four years) effects of loneliness and social isolation can be even more devastating, including; Increased blood pressure, depression, weight gain, smoking alcohol/drug use, and alone time and decreased physical activity, cognition, heart health, and sleep, stroke and coronary heart disease, in particular.
+
 
