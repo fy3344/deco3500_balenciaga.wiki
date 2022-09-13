@@ -1,4 +1,8 @@
 # Table of Contents
 [Home](./)
 
-## Week7
+## Documentation
+<details>
+  <summary>Week7</summary>
+
+* [Academic studies]
