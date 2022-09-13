@@ -5,4 +5,4 @@
 <details>
   <summary>Week7</summary>
 
-* [Academic studies](Week7 - Research)
+* [Academic studies](Week7 Research)
