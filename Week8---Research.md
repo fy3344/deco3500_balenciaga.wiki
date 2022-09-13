@@ -31,22 +31,22 @@ Risk factors for loneliness and social isolation among older people include: fam
 
 ### Personal perspectives:
 
-1. Living alone or due to lack of close family ties
+**1. Living alone or due to lack of close family ties**
 
-2. Lose connection with their friendship networks and hard to initiate and belong to a new one
+**2. Lose connection with their friendship networks and hard to initiate and belong to a new one**
 
-3. Inability to actively participate in community activities.
+**3. Inability to actively participate in community activities.**
 
-4. Circumstances greater geographical mobility and less cohesive communities have contributed a who level of loneliness in the elderly generation.
+**4. Circumstances greater geographical mobility and less cohesive communities have contributed a who level of loneliness in the elderly generation.**
 
-5. Additional remarks on the third point:
+**5. Additional remarks on the third point:**
 
     a. The first document above clearly puts forward that old people should be encouraged to participate in social activities.
 
     b. The second paper above did not explicitly mention it, but according to the second point, it can be extended that we need to enhance 
     their interaction with others, so as to emphasize the necessity of matching user videos with our app.
 
-6. Additional remarks on the fourth point:
+**6. Additional remarks on the fourth point:**
 
     a. Today's more convenient transportation means that the younger generation are more likely to leave home to work in another place, and 
     thus spend less time with the older generation (link # 1).
