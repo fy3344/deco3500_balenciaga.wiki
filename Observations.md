@@ -1,4 +1,4 @@
-## Findings based on interviews
+## Findings based on interviews - 1
 * Most users like being around someone who teaches how to cook
 * Safety and ease of use are common concerns, so the operation process should be simple and not overly distracting the user's senses
 * Users are happy to learn new cooking, but should keep it simple and without extra hassle
