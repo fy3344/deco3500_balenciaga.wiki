@@ -16,16 +16,16 @@ Perspective: VR technology provides a richer sensory experience for the elderly 
 
 > Source: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4450013/
 
-2. Elderly population is faced with numerous physical, psychological and social role changes that challenge their sense of self and capacity to live happily. Many people experience loneliness and depression in old age, either as a result of living alone or due to lack of close family ties and reduced connections with their culture of origin, which results in an inability to actively participate in community activities. With advancing age, it is inevitable that people lose connection with their friendship networks and that they find it more difficult to initiate new friendships and to belong to new networks.
+2. Elderly population is faced with numerous physical, psychological and social role changes that challenge their sense of self and capacity to live happily. Many people experience loneliness and depression in old age, either as a result of living alone or due to lack of close family ties and reduced connections with their culture of origin, which results in an inability to actively participate in community activities. **With advancing age, it is inevitable that people lose connection with their friendship networks and that they find it more difficult to initiate new friendships and to belong to new networks.**
 
 > Source: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3016701/
 
 3. 50% of individuals aged over 60 are at risk of social isolation and one-third will experience some degree of loneliness later in life. 
-Risk factors for loneliness and social isolation among older people include: family dispersal, decreased mobility and income, loss of loved ones, and poor health. It is thought that societal change including reduced inter-generational living, greater geographical mobility and less cohesive communities have also contributed to higher levels of loneliness in the older population.
+Risk factors for loneliness and social isolation among older people include: f**amily dispersal, decreased mobility and income, loss of loved ones, and poor health.** It is thought that societal change including reduced inter-generational living, **greater geographical mobility and less cohesive communities** have also contributed to higher levels of loneliness in the older population.
 
 > Source: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4450013/
 
-4. Loneliness and social isolation have been shown to significantly impact older adults, both physically and emotionally. Areas of the older adult’s life that can be negatively affected when the individual is experiencing loneliness and/or social isolation. The long-term (greater than four years) effects of loneliness and social isolation can be even more devastating, including; Increased blood pressure, depression, weight gain, smoking alcohol/drug use, and alone time and decreased physical activity, cognition, heart health, and sleep, stroke and coronary heart disease, in particular.
+4. Loneliness and social isolation have been shown to significantly impact older adults, both physically and emotionally. **Areas of the older adult’s life that can be negatively affected when the individual is experiencing loneliness and/or social isolation.** The long-term (greater than four years) effects of loneliness and social isolation can be even more devastating, including; Increased blood pressure, depression, weight gain, smoking alcohol/drug use, and alone time and decreased physical activity, cognition, heart health, and sleep, stroke and coronary heart disease, in particular.
 
 > Source: https://link.springer.com/article/10.1007/s12603-020-1323-6
 
@@ -61,4 +61,6 @@ Risk factors for loneliness and social isolation among older people include: fam
     target audience (simple interface, specially designed large-size text font for the elderly, voice input etc.). The main points are 
     simple, effective and easy to do.
 
-7. The fourth literature above emphasized the significant impact that isolation can bring to the elderly. That is why we must want to cut down on feeling of loneliness in elderly people and encourage them to actively participate more in social activities of the reason.
+**7. The fourth literature above emphasized the significant impact that isolation can bring to the elderly.** 
+
+That is why we must want to cut down on feeling of loneliness in elderly people and encourage them to actively participate more in social activities of the reason.
