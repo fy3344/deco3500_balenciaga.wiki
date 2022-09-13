@@ -62,3 +62,5 @@ Personal perspectives from Jiaao:
     d. It can draw out the problems existing in the use of technology by the older generation, so as to highlight our design space for the 
     target audience (simple interface, specially designed large-size text font for the elderly, voice input etc.). The main points are 
     simple, effective and easy to do.
+
+7. The fourth literature above emphasized the significant impact that isolation can bring to the elderly. That is why we must want to cut down on feeling of loneliness in elderly people and encourage them to actively participate more in social activities of the reason.
