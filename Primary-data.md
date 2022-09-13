@@ -3,8 +3,11 @@
 ## Questions:
 
 Q1: Do you prefer text recipes and videos or do you want someone around to teach you how to cook? Why?
+
 Q2: If a VR device taught you how to cook, what features do you think the device would need?
+
 Q3: Would you be willing to record your cooking or learn to cook? What do you think it would do to record it?
+
 Q4: Are these videos you would want to share with others?
 
 ## Interviewee A:
