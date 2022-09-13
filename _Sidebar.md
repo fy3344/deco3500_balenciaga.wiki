@@ -5,4 +5,4 @@
 <details>
   <summary>Week7</summary>
 
-* [Academic studies](Week7 Research)
+* [Academic studies](https://github.com/fy3344/deco3500_balenciaga/wiki/Week7---Research)
