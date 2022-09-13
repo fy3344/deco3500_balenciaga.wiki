@@ -36,7 +36,7 @@ Q1: I prefer people around me to teach me, because it allows me to control the a
 
 Q2: Need evaluation function, always give feedback on my operation.
 
-Q3: Record my cooking. I can record the vibrato, maybe I can become an internet celebrity.
+Q3: Record my cooking. I can record the TIKTOK, maybe I can become an internet celebrity.
 
 Q4: I am willing to share, sharing on the Internet is a good choice, maybe it will make a profit.
 
