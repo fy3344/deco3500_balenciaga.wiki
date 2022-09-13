@@ -7,3 +7,4 @@
 
 * [Academic studies](https://github.com/fy3344/deco3500_balenciaga/wiki/Week7---Research)
 * [Primary data](https://github.com/fy3344/deco3500_balenciaga/wiki/Primary-data)
+* [Obersvations](https://github.com/fy3344/deco3500_balenciaga/wiki/Observations)
