@@ -1,4 +1,3 @@
-# Design for different user preferences/goals
 ## Findings based on interviews
 * Most users like being around someone who teaches how to cook
 * Safety and ease of use are common concerns, so the operation process should be simple and not overly distracting the user's senses
