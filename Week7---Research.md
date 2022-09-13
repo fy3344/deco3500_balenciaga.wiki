@@ -29,3 +29,14 @@ Risk factors for loneliness and social isolation among older people include: fam
 
 > Source: https://link.springer.com/article/10.1007/s12603-020-1323-6
 
+### Personal perspectives:
+
+Personal perspectives from Jiaao:
+
+1. Living alone or due to lack of close family ties
+
+2. Lose connection with their friendship networks and hard to initiate and belong to a new one
+
+3. Inability to actively participate in community activities.
+
+4. Circumstances greater geographical mobility and less cohesive communities have contributed a who level of loneliness in the elderly generation.
