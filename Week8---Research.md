@@ -21,7 +21,7 @@ Perspective: VR technology provides a richer sensory experience for the elderly 
 > Source: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3016701/
 
 3. 50% of individuals aged over 60 are at risk of social isolation and one-third will experience some degree of loneliness later in life. 
-Risk factors for loneliness and social isolation among older people include: f**amily dispersal, decreased mobility and income, loss of loved ones, and poor health.** It is thought that societal change including reduced inter-generational living, **greater geographical mobility and less cohesive communities** have also contributed to higher levels of loneliness in the older population.
+Risk factors for loneliness and social isolation among older people include: **family dispersal, decreased mobility and income, loss of loved ones, and poor health.** It is thought that societal change including reduced inter-generational living, **greater geographical mobility and less cohesive communities** have also contributed to higher levels of loneliness in the older population.
 
 > Source: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4450013/
 
