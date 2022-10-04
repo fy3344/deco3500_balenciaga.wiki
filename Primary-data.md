@@ -73,4 +73,4 @@ Q2: Everything, except my bank card PIN, I really like to share my life, but my 
 Q3:I do, complete strangers make me feel uneasy and terrified, but if it's a community or an older college classmate, I don't mind even if you don't know me.
 
 
-Q4It's embarrassing, I'm a very lively person, I'm worried that people think I'm too noisy, or it's difficult to talk if the two people don't have a common topic
+Q4:It's embarrassing, I'm a very lively person, I'm worried that people think I'm too noisy, or it's difficult to talk if the two people don't have a common topic
