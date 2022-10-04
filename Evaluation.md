@@ -19,7 +19,7 @@ During the testing, we need to record the time consumed on each task and focus m
 4. Which prototype do you prefer? (Ask when the second prototype is finished testing)
 
 ## Results
-<img width="500" alt="图片 1" src="https://user-images.githubusercontent.com/70873896/193876789-c205fd97-2192-48fc-9754-b9b9a5041bc5.png">
+<img width="500" height="350" alt="图片 1" src="https://user-images.githubusercontent.com/70873896/193876789-c205fd97-2192-48fc-9754-b9b9a5041bc5.png">
 
 <img width="416" alt="2" src="https://user-images.githubusercontent.com/70873896/193876821-3d2ff617-d337-4850-98d8-d13b35224cfe.png">
 
