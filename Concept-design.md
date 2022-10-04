@@ -29,10 +29,11 @@ https://www.rootsofloneliness.com/middle-age-loneliness
 
 https://pubmed.ncbi.nlm.nih.gov/22691733/
 
+<img width="319" alt="1" src="https://user-images.githubusercontent.com/70873896/193863373-3fc69106-8c79-4c67-9e63-dc1cde9c5163.png">
+
 **_Mobile phone interface design for middle-aged people_**
 
 As the interview results shown, middle aged group may require mobile website as the platform rather than high-tech equipment. Therefore, the product is designed as a mobile website and focus on middle aged user experience. The paper is also researching the main factor that middle aged people using smartphone. The design guideline and framework will refers these main factor.
-
 
 ## Main feature:
 
