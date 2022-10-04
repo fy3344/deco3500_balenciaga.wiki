@@ -33,7 +33,6 @@ https://pubmed.ncbi.nlm.nih.gov/22691733/
 As the interview results shown, middle aged group may require mobile website as the platform rather than high-tech equipment. Therefore, the product is designed as a mobile website and focus on middle aged user experience. The paper is also researching the main factor that middle aged people using smartphone. The design guideline and framework will refers these main factor.
 
 
-
 ## Main feature:
 
 **Daily diet record：**
@@ -47,10 +46,10 @@ As the interview results shown, middle aged group may require mobile website as 
 
 **Diet Community:**
 
-1.Search for recipes and learn how to make healthy meals
+1. Search for recipes and learn how to make healthy meals
 > Study and develop good eating habits
 
-2.Divided into posts and video modules
+2. Divided into posts and video modules
 > Posts: User diet clock post with text and pictures form
 > Video: Official recipe with text assisted introduction
 
