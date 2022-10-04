@@ -12,8 +12,15 @@
 </details>
 
 <details>
+  <summary>Week9</summary>
+
+* [Initial Prototype]()
+</details>
+
+<details>
   <summary>Week10</summary>
 
 * [Prototype](https://github.com/fy3344/deco3500_balenciaga/wiki/Prototype)
+* [Evaluation](https://github.com/fy3344/deco3500_balenciaga/wiki/Evaluation)
 </details>
 
