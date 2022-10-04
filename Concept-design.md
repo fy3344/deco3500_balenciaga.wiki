@@ -7,6 +7,7 @@ _**Eating Disorders in Middle age**_
 https://www.verywellmind.com/midlife-eating-disorders-4177137
 
 **_The problem of loneliness in middle age_**
+
 **Insight:** As the first paper mention, loneliness will also cause eating disorder in middle age. Middle age is the transition from young to old. During this transition period, middle-aged people often feel lonely due to the pressure from various aspects. It includes: 
 
 * Feeling unfulfilled and lost in life or unsure how to deal with it
@@ -37,10 +38,10 @@ As the interview results shown, middle aged group may require mobile website as 
 
 **Daily diet record：**
 
-1.Privately clock in daily meal recipes/share community clock. 
+1. Privately clock in daily meal recipes/share community clock. 
 > Monitor daily healthy eating
 
-2.Calendar Record Form 
+2. Calendar Record Form 
 > Record own life and review in the future
 > Share to friends or other people to communicated with them
 
