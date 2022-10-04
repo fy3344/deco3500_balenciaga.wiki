@@ -62,7 +62,7 @@ _Answer of additional question:_
 2. None
 3. Task 4. Because the alarm for breakfast had already been set and the interactive animation to adjust the time had not been made.
 
-_Observation: _
+**Observation:**
 Since the phone already has its own alarm clock component, we needed to further explore the user's willingness to use the alarm clock within our software.
 
 **Evaluator 3(Zinan):**
@@ -80,7 +80,7 @@ _Answer of additional question:_
 2. Task4. I do not know how to add the time.
 3. Maybe making some add icons like ”+” is better. However, I still think this task is not necessary for me to record my diet.
 
-_Observation: _
+**Observation:**
 Users need more metaphors to help them understand how to interact with the interface, such as icons. Also, the Clock function need to be considered whether it is needed.
 
 **Evaluator 4: (jc)**
@@ -111,7 +111,7 @@ _Answer of additional question:_
 3. Regarding finding meat, I think that the existing recipe interface may not have the function to search by food category
 4. Both have their own advantages, for example 2 is more concise, but 1's matching function is more detailed
 
-_Observation: _
+**Observation:**
 Users are confused about parts of the interface, such as when looking for a specific food recipe, so more guidance may need to be added in these parts
  
  
