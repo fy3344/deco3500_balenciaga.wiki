@@ -61,10 +61,12 @@ _Answer of additional question:_
 1. The first task is the most difficult. The number “11” and “31” cannot be catched immediately and I cannot link the context with the above calendar quickly. The suggestion is to bold the number and add some white ticks inside the green boxes.
 2. None
 3. Task 4. Because the alarm for breakfast had already been set and the interactive animation to adjust the time had not been made.
+
 _Observation: _
 Since the phone already has its own alarm clock component, we needed to further explore the user's willingness to use the alarm clock within our software.
 
 **Evaluator 3(Zinan):**
+
 _Time used (First/ Second/ Third attempt):_
 * Task1: 13s/ 8s/ 9s
 * Task2: 6s/ 5s/ 6s
@@ -72,10 +74,12 @@ _Time used (First/ Second/ Third attempt):_
 * Task4: 13s (Do not know how to add the time)/ 10s(fail)/ 13s
 * Task5: 10s/ 9s / 7s
 * Task6: 9s/ 6s/ 6s
+
 _Answer of additional question:_
 1. Most of the tasks are fine but the task4 is hard for me to complete.
 2. Task4. I do not know how to add the time.
 3. Maybe making some add icons like ”+” is better. However, I still think this task is not necessary for me to record my diet.
+
 _Observation: _
 Users need more metaphors to help them understand how to interact with the interface, such as icons. Also, the Clock function need to be considered whether it is needed.
 
@@ -100,11 +104,13 @@ _Time used (First/ Second/ Third attempt):_
 * Task4: 13s /9s /5s
 * Task5: 11s /6s /4s
 * Task6: 8s /5s /2s
+
 _Answer of additional question:_
 1. I think it's still the alarm clock
 2. The buttons are all clear, except for the lack of an edit button for the alarm clock
 3. Regarding finding meat, I think that the existing recipe interface may not have the function to search by food category
 4. Both have their own advantages, for example 2 is more concise, but 1's matching function is more detailed
+
 _Observation: _
 Users are confused about parts of the interface, such as when looking for a specific food recipe, so more guidance may need to be added in these parts
  
