@@ -56,7 +56,8 @@ _Time used (First/ Second/ Third attempt):_
 * Task3: 11.3s/ 9s/ 8s 
 * Task4: 10s/ 8s/ 7s
 * Task5: 5.46s/ 5s/ 4s
-* Task6: 8.51s/ 7s/ 6s
+* Task6: 8.51s/ 7s/ 6s]
+
 _Answer of additional question:_
 1. The first task is the most difficult. The number “11” and “31” cannot be catched immediately and I cannot link the context with the above calendar quickly. The suggestion is to bold the number and add some white ticks inside the green boxes.
 2. None
@@ -91,6 +92,7 @@ _Time used (First/ Second/ Third attempt):_
 * Task4: 8s/ 6s/ 5s
 * Task5: 9s/ 8s/ 7s
 * Task6: 8s/ 6s/ 7s
+
 _Answer of additional question:_
 1. they are all considerably easy, it just that it was difficult to relate the tasks to the nagivation bar the bottom of the page. Especially ‘eat together’ sounded abstract to me until I clicked into it.
 2. there were often buttons missing, such as no where to add alarms, to add meals, etc. it would also be better if the page can prompt notifications when something is completed. 
