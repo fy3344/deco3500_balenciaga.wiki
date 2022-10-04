@@ -33,6 +33,8 @@ https://pubmed.ncbi.nlm.nih.gov/22691733/
 
 **_Mobile phone interface design for middle-aged people_**
 
+https://dl-acm-org.ezproxy.library.uq.edu.au/doi/pdf/10.1145/2967175.2967386
+
 As the interview results shown, middle aged group may require mobile website as the platform rather than high-tech equipment. Therefore, the product is designed as a mobile website and focus on middle aged user experience. The paper is also researching the main factor that middle aged people using smartphone. The design guideline and framework will refers these main factor.
 
 ## Main feature:
