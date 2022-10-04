@@ -14,7 +14,7 @@
 <details>
   <summary>Week9</summary>
 
-* [Initial Prototype]()
+* [Initial Prototype](https://github.com/fy3344/deco3500_balenciaga/wiki/Initial-prototype)
 </details>
 
 <details>
