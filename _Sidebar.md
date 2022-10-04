@@ -15,7 +15,7 @@
   <summary>Week9</summary>
 
 
-* [User research](https://github.com/fy3344/deco3500_balenciaga/wiki/user-research-update)
+* [User research update](https://github.com/fy3344/deco3500_balenciaga/wiki/user-research-update)
 * [Concept design](https://github.com/fy3344/deco3500_balenciaga/wiki/Concept-design)
 * [Initial Prototype](https://github.com/fy3344/deco3500_balenciaga/wiki/Initial-prototype)
 </details>
