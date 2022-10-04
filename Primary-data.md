@@ -41,4 +41,22 @@ Q3: Record my cooking. I can record the TIKTOK, maybe I can become an internet c
 Q4: I am willing to share, sharing on the Internet is a good choice, maybe it will make a profit.
 
 
+# Interview - 2
 
+## Questions:
+Q1: Do you enjoy talking to others while eating?
+Q2: What topics do you like to talk about in general?
+Q3：Do you mind talking to strangers?
+Q4：What worries you the most when communicate with others?
+
+## Interviewee A:
+Q1:Sure, but unfortunately my kids are all reading, so I eat alone most of the time, so I watch TV.
+Q2: I would ask my family how the day was going, weather, news, food, etc.
+Q3:I don't mind, in fact, since my family is often away from home, I'm often bored by myself, so it's nice to have someone to talk to.
+Q4:Of course it's a security issue, so I don't want to talk about too private topics when chatting, and I'm also afraid of meeting scammers. I know that many scammers will target people like me.
+
+## Interviewee B:
+Q1: Of course, I really enjoy having lunch or dinner with others, so if I'm home alone, I'll choose to go to my friends for dinner.
+Q2: Everything, except my bank card PIN, I really like to share my life, but my children are abroad, so I am also expanding my private life circle now.
+Q3:I do, complete strangers make me feel uneasy and terrified, but if it's a community or an older college classmate, I don't mind even if you don't know me.
+Q4It's embarrassing, I'm a very lively person, I'm worried that people think I'm too noisy, or it's difficult to talk if the two people don't have a common topic
