@@ -14,8 +14,8 @@
 <details>
   <summary>Week9</summary>
 
-* [Initial Prototype](https://github.com/fy3344/deco3500_balenciaga/wiki/Initial-prototype)
 * [Concept design](https://github.com/fy3344/deco3500_balenciaga/wiki/Concept-design)
+* [Initial Prototype](https://github.com/fy3344/deco3500_balenciaga/wiki/Initial-prototype)
 </details>
 
 <details>
