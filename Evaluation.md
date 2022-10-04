@@ -27,6 +27,7 @@ During the testing, we need to record the time consumed on each task and focus m
 
 ## Observation: 
 The number “11” and “31” in the task 1 cannot be catched immediately and I cannot link the context with the above calendar quickly. The suggestion is to bold the number and add some white ticks inside the green boxes.
+
 Since the phone already has its own alarm clock component, we needed to further explore the user's willingness to use the alarm clock within our software.
 
 Users need more metaphors to help them understand how to interact with the interface, such as icons. Also, the Clock function needs to be considered whether it is needed.
