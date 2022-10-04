@@ -18,3 +18,22 @@ During the testing, we need to record the time consumed on each task and focus m
 3, Which task made you stop for several seconds or feel confused? (If occured)
 4. Which prototype do you prefer? (Ask when the second prototype is finished testing)
 
+
+## Row Data
+
+**Evaluator 1(feiyu):**
+
+_Time used (First/ Second/ Third attempt):_
+* Task1:  8.74s/ 8s/ 6s
+* Task2: 4.80s/ 3s/ 3s
+* Task3: 10.03s (can't add beef and chicken)/ 12s/ 10s
+* Task4: 16.26s (the alarm was already set)/ 13s /12s
+* Task5: 11.66s/ 10s/ 11s
+* Task6: 17.62 (need an invite success page)/ 14s/ 12s
+
+_Answer of additional question:_
+
+1. There are several tasks that cannot be completed very smoothly and do not respond after clicking. Task3 is the most difficult because it only jumps to 24 after clicking on 22 and does not respond after clicking on beef and chicken.
+2. Task4, the alarm clock has been set
+3. Task3
+
