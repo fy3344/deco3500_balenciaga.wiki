@@ -61,8 +61,7 @@ _Answer of additional question:_
 1. The first task is the most difficult. The number “11” and “31” cannot be catched immediately and I cannot link the context with the above calendar quickly. The suggestion is to bold the number and add some white ticks inside the green boxes.
 2. None
 3. Task 4. Because the alarm for breakfast had already been set and the interactive animation to adjust the time had not been made.
- 
-Observation: 
+_Observation: _
 Since the phone already has its own alarm clock component, we needed to further explore the user's willingness to use the alarm clock within our software.
 
 **Evaluator 3(Zinan):**
@@ -77,8 +76,40 @@ _Answer of additional question:_
 1. Most of the tasks are fine but the task4 is hard for me to complete.
 2. Task4. I do not know how to add the time.
 3. Maybe making some add icons like ”+” is better. However, I still think this task is not necessary for me to record my diet.
-
-Observation: 
+_Observation: _
 Users need more metaphors to help them understand how to interact with the interface, such as icons. Also, the Clock function need to be considered whether it is needed.
+
+**Evaluator 4: (jc)**
+_Time used (First/ Second/ Third attempt):_
+* Task1: 10s/ 9s/ 10s
+* Task2: 11s/ 12s/ 9s
+* Task3: 11s/ 11s/ 8s
+* Task4: 8s/ 6s/ 5s
+* Task5: 9s/ 8s/ 7s
+* Task6: 8s/ 6s/ 7s
+_Answer of additional question:_
+1. they are all considerably easy, it just that it was difficult to relate the tasks to the nagivation bar the bottom of the page. Especially ‘eat together’ sounded abstract to me until I clicked into it.
+2. there were often buttons missing, such as no where to add alarms, to add meals, etc. it would also be better if the page can prompt notifications when something is completed. 
+3. the way to find specific meals, it was named community but it looked more like a recipe app. also it was hard to understand ‘eat together’ and to correlate it to inviting people to lunch or dinner.
+
+**Evaluator 5(Junwen):**
+_Time used (First/ Second/ Third attempt):_
+* Task1: 5s /3s /2s
+* Task2: 5s /4s /3s
+* Task3: 8s /7s/ 4s 
+* Task4: 13s /9s /5s
+* Task5: 11s /6s /4s
+* Task6: 8s /5s /2s
+_Answer of additional question:_
+1. I think it's still the alarm clock
+2. The buttons are all clear, except for the lack of an edit button for the alarm clock
+3. Regarding finding meat, I think that the existing recipe interface may not have the function to search by food category
+4. Both have their own advantages, for example 2 is more concise, but 1's matching function is more detailed
+_Observation: _
+Users are confused about parts of the interface, such as when looking for a specific food recipe, so more guidance may need to be added in these parts
+ 
+ 
+
+
 
 
