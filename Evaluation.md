@@ -35,7 +35,6 @@ Users show some confusion about the interface, they sometimes need to ask the sp
 ## Row Data
 
 **Evaluator 1(feiyu):**
-
 _Time used (First/ Second/ Third attempt):_
 * Task1:  8.74s/ 8s/ 6s
 * Task2: 4.80s/ 3s/ 3s
@@ -49,4 +48,37 @@ _Answer of additional question:_
 1. There are several tasks that cannot be completed very smoothly and do not respond after clicking. Task3 is the most difficult because it only jumps to 24 after clicking on 22 and does not respond after clicking on beef and chicken.
 2. Task4, the alarm clock has been set
 3. Task3
+
+**Evaluator 2: (Ben)**
+_Time used (First/ Second/ Third attempt):_
+* Task1: 9.69s/ 7s/ 4s
+* Task2: 4.62s/ 4s/ 3s 
+* Task3: 11.3s/ 9s/ 8s 
+* Task4: 10s/ 8s/ 7s
+* Task5: 5.46s/ 5s/ 4s
+* Task6: 8.51s/ 7s/ 6s
+_Answer of additional question:_
+1. The first task is the most difficult. The number “11” and “31” cannot be catched immediately and I cannot link the context with the above calendar quickly. The suggestion is to bold the number and add some white ticks inside the green boxes.
+2. None
+3. Task 4. Because the alarm for breakfast had already been set and the interactive animation to adjust the time had not been made.
+ 
+Observation: 
+Since the phone already has its own alarm clock component, we needed to further explore the user's willingness to use the alarm clock within our software.
+
+**Evaluator 3(Zinan):**
+_Time used (First/ Second/ Third attempt):_
+* Task1: 13s/ 8s/ 9s
+* Task2: 6s/ 5s/ 6s
+* Task3: 14s/ 11s/ 12s
+* Task4: 13s (Do not know how to add the time)/ 10s(fail)/ 13s
+* Task5: 10s/ 9s / 7s
+* Task6: 9s/ 6s/ 6s
+_Answer of additional question:_
+1. Most of the tasks are fine but the task4 is hard for me to complete.
+2. Task4. I do not know how to add the time.
+3. Maybe making some add icons like ”+” is better. However, I still think this task is not necessary for me to record my diet.
+
+Observation: 
+Users need more metaphors to help them understand how to interact with the interface, such as icons. Also, the Clock function need to be considered whether it is needed.
+
 
