@@ -13,6 +13,6 @@
 
 <details>
   <summary>Week10</summary>
-  * [Prototype](https://github.com/fy3344/deco3500_balenciaga/wiki/Prototype)
+* [Prototype](https://github.com/fy3344/deco3500_balenciaga/wiki/Prototype)
 </details>
 
