@@ -12,7 +12,7 @@
 <details>
   <summary>Week7</summary>
 
-* [Preparation for stand up](https://github.com/fy3344/deco3500_balenciaga/wiki/Preparation-for-stand-up)
+* [Preparation for improvement](https://github.com/fy3344/deco3500_balenciaga/wiki/Preparation-for-stand-up)
 </details>
 
 <details>
