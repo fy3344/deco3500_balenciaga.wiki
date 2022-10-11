@@ -45,3 +45,20 @@ The weakened immune system, weakened digestive function and degraded sense of ta
 ### Target Audience: Middle-aged People
 Middle-aged people aged 45-59 years are approaching old age, and they become the target audience of this study in order to prevent geriatric syndromes and improve the quality of life when they are approaching old age.Between 2015 and 2050, the proportion of the global population aged 60 years or older will nearly double from 12% to 22% [8]. In the future, the percentage of the ageing population increases, so it is necessary for middle-aged people to try to maintain their health through diet before entering the time period of old age. Maintaining nutritional balance and reducing or improving the negative effects they may experience during the ageing process are key directions for middle-aged people who want to grow old healthily. There are two aspects of healthy ageing: physical health as well as mental health. In terms of physical health, middle-aged people may have unhealthy or low-quality eating habits due to a lack of proper dietary guidance, which may lead to an increased probability of various chronic non-communicable diseases due to nutritional deficiencies or overnutrition. In terms of mental health, older adults may be motivated to eat because of psychological anorexia. Therefore, our program is designed to help middle-aged people maintain a positive and healthy psychological state while engaging in a healthy diet.
 
+## Reference
+[1]A. Trichopoulou et al., "Diet and overall survival in elderly people", BMJ, vol. 311, no. 7018, pp. 1457-1460, 1995. Available: 10.1136/bmj.311.7018.1457 [Accessed 31 August 2022].
+
+[2]G. Wick and B. Grubeck-Loebenstein, "Primary and secondary alterations of immune reactivity in the elderly: impact of dietary factors and disease", Immunological Reviews, vol. 160, no. 1, pp. 171-184, 1997. Available: 10.1111/j.1600-065x.1997.tb01037.x [Accessed 31 August 2022]. 
+
+[3]C. Probart, L. Davis, J. Hibbard and R. Kime, "Factors that influence the elderly to use traditional or nontraditional nutrition information sources", Journal of the American Dietetic Association, vol. 89, no. 12, pp. 1758-1762, 1989. Available: 10.1016/s0002-8223(21)02464-0.
+
+[4]"Smartphone usage by age UK 2012-2020 | Statista", Statista, 2022. [Online]. Available: https://www.statista.com/statistics/300402/smartphone-usage-in-the-uk-by-age/. [Accessed: 01- Sep- 2022].
+
+[5]I. Andone, K. Błaszkiewicz, M. Eibes, B. Trendafilov, C. Montag and A. Markowetz, "How age and gender affect smartphone usage", Proceedings of the 2016 ACM International Joint Conference on Pervasive and Ubiquitous Computing: Adjunct, 2016. Available: 10.1145/2968219.2971451 [Accessed 1 September 2022].
+
+[6]L. Donini, C. Savina and C. Cannella, "Eating Habits and Appetite Control in the Elderly: The Anorexia of Aging", International Psychogeriatrics, vol. 15, no. 1, pp. 73-87, 2003. Available: 10.1017/s1041610203008779.
+
+[7]W. Organization, Food and Agriculture Organization of the United Nations and World Health Organization, Diet, Nutrition and the Prevention of Chronic Diseases. Geneva: World Health Organization, 2003.
+
+[8]Who.int. 2022.Ageing and health. [online] Available at: <https://www.who.int/zh/news-room/fact-sheets/detail/ageing-and-health> [Accessed 3 September 2022].
+
