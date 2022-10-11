@@ -3,6 +3,13 @@
 
 ## Documentation
 <details>
+  <summary>Week5</summary>
+
+* [Initial research](https://github.com/fy3344/deco3500_balenciaga/wiki/Initial-research)
+* [Design opportunity](https://github.com/fy3344/deco3500_balenciaga/wiki/Design-opportunity)
+</details>
+
+<details>
   <summary>Week8</summary>
 
 * [Academic studies](https://github.com/fy3344/deco3500_balenciaga/wiki/Week8---Research)
