@@ -13,8 +13,8 @@
 12. What is your opinion or advice on eating healthy?
 
 ## Result
-![](https://imgur.com/a/8pTVEJY)
-![](https://imgur.com/rvzfEg4)
+![](https://imgur.com/a/8pTVEJY.png)
+![](https://imgur.com/rvzfEg4.png)
 
 ## Analysis
 As the information shown in the above summary, it is easy to find that most participants have noticed the importance of diet, but they always ignore it because of other things. There are some possible reasons why they neglect healthy eating, some also mentioned in the insights part. For example, if they suddenly do not know what to eat, some of them will be willing to have some fast food, such as instant noodles, fried chicken, and other convenient but relatively unhealthy food. Moreover, some participants would prefer to eat at restaurants, while two of the participants will go to the extreme of considering eating nothing until the next meal.  All these choices will destroy the original diet plan. 63.3% of the participants sometimes think about balanced nutritional intake, but only 26.7% of the participants will always consider it. We all know that as we age, nutritional intake and a healthy diet are critical for preventing disease or dealing with certain chronic illnesses. Probably we could find a way to not only remind them of keeping a healthy diet but also give them suggestions to help meet their daily nutrition requirements. According to the result of the survey, 70% of the participants choose “cook by myself”, including “cook by families”; and they will ask others and watch food-related online posts and videos when they do not know what to eat. We could provide them with some recipe recommendations, with the purpose of giving them some inspiration, and encouraging them to cook some healthy dishes by themselves.
