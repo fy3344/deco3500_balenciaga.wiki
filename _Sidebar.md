@@ -10,6 +10,12 @@
 </details>
 
 <details>
+  <summary>Week6</summary>
+
+* [asdasd](asdasd)
+</details>
+
+<details>
   <summary>Week7</summary>
 
 * [Preparation for improvement](https://github.com/fy3344/deco3500_balenciaga/wiki/Preparation-for-improvement)
