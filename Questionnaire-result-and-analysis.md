@@ -13,7 +13,7 @@
 12. What is your opinion or advice on eating healthy?
 
 ## Result
-![](https://imgur.com/a/8pTVEJY.png)
+![](https://imgur.com/XVOTg4o.png)
 ![](https://imgur.com/rvzfEg4.png)
 
 ## Analysis
