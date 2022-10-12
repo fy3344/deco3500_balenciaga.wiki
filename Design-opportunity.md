@@ -10,9 +10,10 @@ There are some insights that were collected by performing research and conductin
 * Some older adults have specific dietary needs, but they often receive health scams and misinformation [3].
 
 * The amount of people using smartphones from the 45-65 is increasing overtime [4]. They mainly focus on looking for updated information and communication functions [5].
-![1](https://user-images.githubusercontent.com/91201620/195045965-584219a2-1df1-4ed1-a882-2be41803f82a.png)
+
 
 ### Interview
+![1](https://user-images.githubusercontent.com/91201620/195045965-584219a2-1df1-4ed1-a882-2be41803f82a.png)
 * Negative effects with ageing
 Chronic diseases that middle-aged people are generally likely to get include hypertension, coronary heart disease, etc. Metabolic problems are mainly caused by the degeneration of organ functions and the nutrients consumed are not well absorbed. For example, glucose that is not fully absorbed can lead to diabetes. Degeneration of digestive function results in poor and unbalanced absorption of nutrients. In addition, decreased taste and chewing ability leads to fewer food choices and lower intake.
 
