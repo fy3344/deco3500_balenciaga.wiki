@@ -23,7 +23,7 @@
   <summary>Week7</summary>
 
 * [Early Investigation & Interview Analyse](https://github.com/fy3344/deco3500_balenciaga/wiki/Early-Investigation-&-Interview-Analyse)
-* [User research update](https://github.com/fy3344/deco3500_balenciaga/wiki/user-research-update)
+* [Interview Protocol](https://github.com/fy3344/deco3500_balenciaga/wiki/Interview-Protocol)
 </details>
 
 <details>
