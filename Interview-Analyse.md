@@ -1,6 +1,8 @@
 Affinity Diagram
 
 
+![image](https://user-images.githubusercontent.com/110754922/195855189-b0356cbb-6ec3-4c31-905a-694987b41183.png)
+![image](https://user-images.githubusercontent.com/110754922/195855232-3bd3ec5b-9093-444f-8e15-474bf12ad85b.png)
 
 
 From the above interviews, we can draw the following conclusions:
