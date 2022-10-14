@@ -14,7 +14,7 @@
   <summary>Week6</summary>
 
 * [Academic studies](https://github.com/fy3344/deco3500_balenciaga/wiki/Week8---Research)
-* [Primary data](https://github.com/fy3344/deco3500_balenciaga/wiki/Primary-data)
+* [Interview](https://github.com/fy3344/deco3500_balenciaga/wiki/Interview)
 * [Requirements](https://github.com/fy3344/deco3500_balenciaga/wiki/Requirements)
 
 
