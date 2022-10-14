@@ -13,7 +13,7 @@
 <details>
   <summary>Week6</summary>
 
-* [Interview](https://github.com/fy3344/deco3500_balenciaga/wiki/Interview)
+* [Early Investigation & Interview](https://github.com/fy3344/deco3500_balenciaga/wiki/Interview)
 * [Requirements](https://github.com/fy3344/deco3500_balenciaga/wiki/Requirements)
 
 
@@ -22,7 +22,7 @@
 <details>
   <summary>Week7</summary>
 
-* [Preparation for improvement](https://github.com/fy3344/deco3500_balenciaga/wiki/Preparation-for-improvement)
+* [Early Investigation & Interview Analyse](https://github.com/fy3344/deco3500_balenciaga/wiki/Early-Investigation-&-Interview-Analyse)
 * [User research update](https://github.com/fy3344/deco3500_balenciaga/wiki/user-research-update)
 </details>
 
