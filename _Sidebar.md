@@ -13,7 +13,7 @@
 <details>
   <summary>Week6</summary>
 
-* [Early Investigation & Interview](https://github.com/fy3344/deco3500_balenciaga/wiki/Interview)
+* [Early Investigation & Interview](https://github.com/fy3344/deco3500_balenciaga/wiki/Early-Investigation-&-Interview)
 * [Requirements](https://github.com/fy3344/deco3500_balenciaga/wiki/Requirements)
 
 
