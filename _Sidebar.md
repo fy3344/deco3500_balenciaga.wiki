@@ -7,6 +7,7 @@
 
 * [Initial research](https://github.com/fy3344/deco3500_balenciaga/wiki/Initial-research)
 * [Design opportunity](https://github.com/fy3344/deco3500_balenciaga/wiki/Design-opportunity)
+* [Concept design](https://github.com/fy3344/deco3500_balenciaga/wiki/Concept-design)
 </details>
 
 <details>
@@ -37,7 +38,7 @@
 <details>
   <summary>Week9</summary>
 
-* [Concept design](https://github.com/fy3344/deco3500_balenciaga/wiki/Concept-design)
+
 * [Initial Prototype](https://github.com/fy3344/deco3500_balenciaga/wiki/Initial-prototype)
 </details>
 
