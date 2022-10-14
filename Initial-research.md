@@ -2,7 +2,7 @@
 Although everyone in the team has done a lot of meaningful research in the domain resaech, after comprehensive consideration of the actual contribution to the society and the difficulty of development, we decided to find a new domain. After communicating with tutors and collecting feedback, we finally decided to set the domain as **Middle-aged and elderly's social problem**.
 
 ## Problem space
-The health of the elderly has always been a social concern, and the diet of the elderly has a significant relationship with their health. Irregular or wrong diet often leads to various physical diseases in the elderly and affects their health. This is the problem that the team focuses on solving. 
+The health of the middle-aged and elderly has always been a social concern, and the diet of the middle-aged and elderly has a significant relationship with their health. Irregular or wrong diet often leads to various physical diseases in the elderly and affects their health. This is the problem that the team focuses on solving. 
 
 ## Research
 ## Health and diet in middle-aged and elderly
@@ -24,7 +24,7 @@ The health of the elderly has always been a social concern, and the diet of the 
 
 > Source: https://pubmed.ncbi.nlm.nih.gov/12834202/
 
-## Internet and smartphone in elderly
+## Internet and smartphone in middle-aged and elderly
 
 1. False and misinformation is often spread online and through advertising, where elderly with chronic medical conditions and specific dietary needs are more vulnerable, therefore, in order to ensure a healthy diet for the elderly, it is necessary to provide appropriate dietary guidance and filter out false information
 
