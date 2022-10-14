@@ -14,7 +14,7 @@ Q4: Are these videos you would want to share with others?
 
 Q1: I'd prefer someone to be around to teach me. Because my cultural level is not high, may not know a lot of words. And I have presbyopia, so reading recipes on my phone or in books makes my eyes uncomfortable.
 
-Q2: Preferably wireless, so I can't trip over the wires (be as safe as possible)
+Q2: No, VR equipment is too complicated for me
 
 Q3: I want to save it so everyone can see it later. I think it's a beautiful thing to document your life.
 
@@ -34,7 +34,7 @@ Q4: Firstly, I will not record some videos easily. Secondly, I just want to shar
 
 Q1: I prefer people around me to teach me, because it allows me to control the amount of each condiment.
 
-Q2: Need evaluation function, always give feedback on my operation.
+Q2: No, VR equipment is too expensive, I am not going to buy VR equipment for learning to cook.
 
 Q3: Record my cooking. I can record the TIKTOK, maybe I can become an internet celebrity.
 
@@ -48,6 +48,7 @@ Q1: Do you enjoy talking to others while eating?
 Q2: What topics do you like to talk about in general?
 Q3：Do you mind talking to strangers?
 Q4：What worries you the most when communicate with others?
+Q5：Would you like to use a VR device to talk to others? 
 
 ## Interviewee A:
 Q1:Sure, but unfortunately my kids are all reading, so I eat alone most of the time, so I watch TV.
@@ -60,6 +61,8 @@ Q3:I don't mind, in fact, since my family is often away from home, I'm often bor
 
 
 Q4:Of course it's a security issue, so I don't want to talk about too private topics when chatting, and I'm also afraid of meeting scammers. I know that many scammers will target people like me.
+
+Q5: No, I am too old to learn something new.
 
 
 
@@ -75,9 +78,7 @@ Q3:I do, complete strangers make me feel uneasy and terrified, but if it's a com
 
 Q4:It's embarrassing, I'm a very lively person, I'm worried that people think I'm too noisy, or it's difficult to talk if the two people don't have a common topic
 
-Most users like being around someone who teaches how to cook
-Safety and ease of use are common concerns, so the operation process should be simple and not overly distracting the user's senses
-Users are happy to learn new cooking, but should keep it simple and without extra hassle
-Many users are willing to share, but some users prefer to share with their own relatives rather than strangers
-Some users want to have a cooking simulation function, which can reduce the cost of learning
-Even assuming a cooking simulation, some users prefer to learn rather than practice
+
+Q5: No, I don't even want to use mobile phone, not mention about VR devices.
+
+
