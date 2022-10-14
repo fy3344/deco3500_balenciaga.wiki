@@ -1,5 +1,5 @@
 ## Domain
-Although everyone in the team has done a lot of meaningful research in the domain resaech, after comprehensive consideration of the actual contribution to the society and the difficulty of development, we decided to find a new domain. After communicating with tutors and collecting feedback, we finally decided to set the domain as **Aged Care**.
+Although everyone in the team has done a lot of meaningful research in the domain resaech, after comprehensive consideration of the actual contribution to the society and the difficulty of development, we decided to find a new domain. After communicating with tutors and collecting feedback, we finally decided to set the domain as **Middle-aged and elders' social problem**.
 
 ## Problem space
 The health of the elderly has always been a social concern, and the diet of the elderly has a significant relationship with their health. Irregular or wrong diet often leads to various physical diseases in the elderly and affects their health. This is the problem that the team focuses on solving. 
