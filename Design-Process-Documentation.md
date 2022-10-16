@@ -46,6 +46,10 @@ https://docs.google.com/document/d/1dAd_707JNxG4eapto_EFFgPGNaTuQUykGfEAgLfJ-rg/
 
 # Week 7
 ### User Investigation Updates
+Affinity Diagram of further user research
+![image](https://user-images.githubusercontent.com/110754922/195855189-b0356cbb-6ec3-4c31-905a-694987b41183.png)
+![image](https://user-images.githubusercontent.com/110754922/195855232-3bd3ec5b-9093-444f-8e15-474bf12ad85b.png)
+
 Below is the justification and raw data of user update-related materials. 
 
 https://docs.google.com/document/d/1dC3M2s66aOH2n548BPKYfVFBeLBIR0eYxMJEbRydxWI/edit?usp=sharing
