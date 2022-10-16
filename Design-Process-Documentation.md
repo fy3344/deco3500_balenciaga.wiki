@@ -46,16 +46,51 @@ https://docs.google.com/document/d/1dAd_707JNxG4eapto_EFFgPGNaTuQUykGfEAgLfJ-rg/
 
 # Week 7
 ### User Investigation Updates
-Affinity Diagram of further user research
-![image](https://user-images.githubusercontent.com/110754922/195855189-b0356cbb-6ec3-4c31-905a-694987b41183.png)
-![image](https://user-images.githubusercontent.com/110754922/195855232-3bd3ec5b-9093-444f-8e15-474bf12ad85b.png)
 
 Below is the justification and raw data of user update-related materials. 
 
 https://docs.google.com/document/d/1dC3M2s66aOH2n548BPKYfVFBeLBIR0eYxMJEbRydxWI/edit?usp=sharing
 
+Affinity diagram of further user research (reference for the link above).
+![image](https://user-images.githubusercontent.com/110754922/195855189-b0356cbb-6ec3-4c31-905a-694987b41183.png)
+![image](https://user-images.githubusercontent.com/110754922/195855232-3bd3ec5b-9093-444f-8e15-474bf12ad85b.png)
+
 ### Choice of Platform
 Our team has selected Augmented reality after consulting with the potential users of the concept. We collected their most used device and platforms to retrieve trending news, videos, and articles. It was found that most middle-aged users prefer website forms of information on their mobile devices. To increase sociality and mobility, our team has chosen to include augmented reality to portray the atmosphere of the user connecting to society while adopting a healthy diet. Augmented reality can be used in many scenarios, such as to assist or teach the user how to cook a particular recipe, to accompany the user while the user is dining, etc. 
 
 # Week 8
+
+### Questionnaire results and analysis
+The questions are listed below:
+1. What is your gender?
+2. What is your age group?
+3. How to describe your current condition?
+4. Do you have a regular mealtime? (Including breakfast, lunch, and dinner)
+5. Who do you usually eat with?
+6. Do you prefer to eat alone or with others?
+7. Do you usually cook by yourself / eat in restaurants/order food delivery?
+8. Will you consider nutrition balance while thinking about what to eat?
+9. Are you satisfied with the current diet?
+10. What will you do if you suddenly don’t know what to eat?
+11. Would you try to cook a healthy dish guided by a recipe, even though you may never cooked before?
+12. What is your opinion or advice on eating healthy?
+
+The results are analyzed below:
+![](https://imgur.com/XVOTg4o.png)
+![](https://imgur.com/rvzfEg4.png)
+
+As the information shown in the above summary, it is easy to find that most participants have noticed the importance of diet, but they always ignore it because of other things. There are some possible reasons why they neglect healthy eating, some also mentioned in the insights part. For example, if they suddenly do not know what to eat, some of them will be willing to have some fast food, such as instant noodles, fried chicken, and other convenient but relatively unhealthy food. Moreover, some participants would prefer to eat at restaurants, while two of the participants will go to the extreme of considering eating nothing until the next meal.  All these choices will destroy the original diet plan. 63.3% of the participants sometimes think about balanced nutritional intake, but only 26.7% of the participants will always consider it. We all know that as we age, nutritional intake and a healthy diet are critical for preventing disease or dealing with certain chronic illnesses. Probably we could find a way to not only remind them of keeping a healthy diet but also give them suggestions to help meet their daily nutrition requirements. According to the result of the survey, 70% of the participants choose “cook by myself”, including “cook by families”; and they will ask others and watch food-related online posts and videos when they do not know what to eat. We could provide them with some recipe recommendations, with the purpose of giving them some inspiration, and encouraging them to cook some healthy dishes by themselves.
+
+Even though only 23.3% of participants always eat alone, almost everyone prefers to eat with others. There are only 30 participants there, what if let us consider that there are hundreds of millions of people aged from 40-70 in the world, how do they deal with the loneliness brought by eating alone? Some potential solutions are to provide them a platform to let them learn from others’ eating experiences,  share their great happiness, and have a chance to ask others for inspiration when they do not know what to eat. The potential solution will not only be required to consider how to maintain their dietary health but also needs to focus on the mental health needs of the user.
+
+### Initial Prototype
+The initial prototype was then produced in Adobe XD after noting the specifications that were mentioned during the meeting. The color was chosen to be green as to color theory, it indicates health and hope. Below is the initial prototype that was used for evaluation purposes, basic interaction is available. 
+![PT1 - Community](https://user-images.githubusercontent.com/88018768/196031146-53f5b4e2-07cf-472d-850e-27e162ff425f.JPG)
+![PT1 - Eat Together](https://user-images.githubusercontent.com/88018768/196031151-5342c128-157d-4fee-843d-c9b2cf711fdb.JPG)
+![PT1 - Record](https://user-images.githubusercontent.com/88018768/196031153-169a5f40-644f-49cc-8549-aebd9da610e4.JPG)
+
+# Week 9
+Raw data of user evaluation is provided down below. Evaluation type: time on task evaluation. 
+
+https://docs.google.com/document/d/1x8WfiCNC78PCyVmrfAODx8axDQ3AWuRUnXCg3OtIsbs/edit#
 
