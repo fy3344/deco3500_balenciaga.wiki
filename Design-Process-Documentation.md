@@ -83,23 +83,53 @@ As the information shown in the above summary, it is easy to find that most part
 
 Even though only 23.3% of participants always eat alone, almost everyone prefers to eat with others. There are only 30 participants there, what if let us consider that there are hundreds of millions of people aged from 40-70 in the world, how do they deal with the loneliness brought by eating alone? Some potential solutions are to provide them a platform to let them learn from others’ eating experiences,  share their great happiness, and have a chance to ask others for inspiration when they do not know what to eat. The potential solution will not only be required to consider how to maintain their dietary health but also needs to focus on the mental health needs of the user.
 
-### Initial Prototype
+### Prototype 1.0
 The initial prototype was then produced in Adobe XD after noting the specifications that were mentioned during the meeting. The color was chosen to be green as to color theory, it indicates health and hope. Below is the initial prototype that was used for evaluation purposes, basic interaction is available. 
 ![PT1 - Community](https://user-images.githubusercontent.com/88018768/196031146-53f5b4e2-07cf-472d-850e-27e162ff425f.JPG)
 ![PT1 - Eat Together](https://user-images.githubusercontent.com/88018768/196031151-5342c128-157d-4fee-843d-c9b2cf711fdb.JPG)
 ![PT1 - Record](https://user-images.githubusercontent.com/88018768/196031153-169a5f40-644f-49cc-8549-aebd9da610e4.JPG)
 
 # Week 9
-During the testing, we need to record the time consumed on each task and focus more on the reflection time and the behavior of the user pausing between tasks. Timely guide users to finish the task if they have any confusion.
+### Time-on-Task Evaluation 1.0
+In week 9, a time-on-task evaluation was conducted. During the testing, we need to record the time consumed on each task and focus more on the reflection time and the behavior of the user pausing between tasks. Timely guide users to finish the task if they have any confusion.
 
-## Results
+### Results
 <img width="700" height="350" alt="图片 1" src="https://user-images.githubusercontent.com/70873896/193876789-c205fd97-2192-48fc-9754-b9b9a5041bc5.png">
 
 <img width="700" height="350" alt="2" src="https://user-images.githubusercontent.com/70873896/193876821-3d2ff617-d337-4850-98d8-d13b35224cfe.png">
 
 <img width="700" height="350" alt="3" src="https://user-images.githubusercontent.com/70873896/193876836-6259adfd-d0f4-4e31-b9be-4602e18b0a4e.png">
 
-Raw data of user evaluation on the initial prototype is provided down below. Evaluation type: time on task evaluation. 
+The first set of raw data on user evaluation on the initial prototype is provided down below. Evaluation type: time on task evaluation. 
 
 https://docs.google.com/document/d/1x8WfiCNC78PCyVmrfAODx8axDQ3AWuRUnXCg3OtIsbs/edit#
 
+### Observation: 
+The numbers “11” and “31” in task 1 cannot be caught immediately and I cannot match the context with the above calendar quickly. The suggestion is to bold the number and add some white ticks inside the green boxes.
+
+Since the phone already has its own alarm clock component, we needed to further explore the user's willingness to use the alarm clock within our application.
+
+Users need more metaphors to help them understand how to interact with the interface, such as icons. Also, the Clock function needs to be considered whether is needed.
+
+Users show some confusion about the interface, they sometimes need to ask about the specific meaning of the relevant part, so the existing layout may need to be further improved for the target age group.
+
+# Week 10
+### Prototype 2.0
+This version of the prototype is improved upon the recommendation and suggestions given in the evaluation. Further time-on-task evaluation will be performed on this Adobe-xd prototype to entire the capability whether it has met our main requirement - increasing sociality while assisting middle-aged users to adopt a healthy diet. 
+![PT2 - Community](https://user-images.githubusercontent.com/88018768/196031799-c9945364-6124-49f6-8df3-6f34c2e1e8e0.JPG)
+![PT2 - Eat Together](https://user-images.githubusercontent.com/88018768/196031801-f8cdf7d8-35c2-488f-9148-d6543ea20d00.JPG)
+![PT2 - Record](https://user-images.githubusercontent.com/88018768/196031805-365745a3-f493-4a6d-a6ef-753ba22f0708.JPG)
+
+### Time-on-Task Evaluation 2.0
+
+### Results
+
+The second set of raw data on user evaluation on the initial prototype is provided down below. Evaluation type: time on task evaluation. 
+
+https://docs.google.com/document/d/13ix1ogDqZLwfpoKoum_P-z6q5L1ULquA-MqBYZ02JdY/edit?usp=sharing
+
+### Observation: 
+
+# Week 11
+### Code-based prototype.
+The code-based prototype was developed during this week with modifications and improvements based on the second time-on-task evaluation. Most of the mentioned problems have been fixed during this final sprint and this prototype is ready for demonstration. 
