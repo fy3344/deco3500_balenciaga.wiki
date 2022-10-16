@@ -4,7 +4,7 @@ The domain: Although everyone on the team has done a lot of meaningful research 
 
 The problem space: The health of the middle-aged and elderly have always been a social concern, and the diet of the middle-aged and elderly has a significant relationship with their health. Irregular or wrong diet often leads to various physical diseases in the elderly and affects their health. This is the problem that the team focuses on solving.
 
-### User Investigation, Research, and Insights
+### Research and Insights
 Research on health. diet, internet, and smartphone in middle-aged
 
 https://docs.google.com/document/d/1MOSc8tiCAUmJVW5mZnnWcokze-TqdI3BG-66dHnGc7I/edit?usp=sharing 
@@ -32,6 +32,14 @@ _**Other Minor Insights**_
 * Some eating habits are caused by a specific family environment and have lasted for decades; thus, it is difficult to change in a short period.
 * As they age, middle-aged people's ability to accept and adapt to electronic products or software is gradually decreasing.
 
+# Week 6
+
+### User Investigation
+The raw data of early user investigation is provided in the google document below.
+
+https://docs.google.com/document/d/1ryojJc1we5dgoWKsUQ6a9R69omijWKCMck44wQHxMY4/edit?usp=sharing
+
 ### Design Opportunities and Concept Design
+The design opportunities and concept designs are provided in the google document below. It includes the aim, target audience, concept requirements, and main features that are planning to be implemented to undergo at least one significant evaluation with the target audience: loneliness. 
 
 https://docs.google.com/document/d/1dAd_707JNxG4eapto_EFFgPGNaTuQUykGfEAgLfJ-rg/edit?usp=sharing
