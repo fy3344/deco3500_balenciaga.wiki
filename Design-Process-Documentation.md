@@ -58,22 +58,16 @@ _**Main Features**_
 
 **Daily diet record：**
 
-1. Privately clock in daily meal recipes/share community clock. 
-> Monitor daily healthy eating
+1. Privately clock in daily meal recipes/share community clock; Monitor daily healthy eating
+2. Calendar Record Form; Record your own life and review it in the future; Share with friends or other people to communicate with them
 
-2. Calendar Record Form 
-> Record own life and review in the future
-> Share to friends or other people to communicated with them
-
-**Diet Community:**
+**Diet Community: **
 
 1. Search for recipes and learn how to make healthy meals: Study and develop good eating habits
-2. Divided into posts and video modules
-> Posts: User diet clock post with text and pictures form
-> Video: Official recipe with text-assisted introduction
+2. Divided into posts and video modules: Posts - user diet clock post with text and pictures form; Video - official recipe with text-assisted introduction
 3. Comment, Star, Be learned to do: Users can exchange eating tips; User recipes and diet posts are recorded for the number of favorites and studies; Increase social activity and sense of accomplishment
 
-**Eat together:**
+**Eat together: **
 
 1. Match meal friends and eat together in the video (Virtual image and Augmented reality): Protect privacy; Increase social activities
 2. Eat with friends online; Increase companionship and reduce loneliness
