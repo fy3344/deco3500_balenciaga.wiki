@@ -35,7 +35,7 @@ _**Other Minor Insights**_
 # Week 6
 
 ### User Investigation
-The raw data of early user investigation is provided in the google document below.
+The raw data and analysis of early user investigation are provided in the google document below.
 
 https://docs.google.com/document/d/1ryojJc1we5dgoWKsUQ6a9R69omijWKCMck44wQHxMY4/edit?usp=sharing
 
@@ -43,3 +43,15 @@ https://docs.google.com/document/d/1ryojJc1we5dgoWKsUQ6a9R69omijWKCMck44wQHxMY4/
 The design opportunities and concept designs are provided in the google document below. It includes the aim, target audience, concept requirements, and main features that are planning to be implemented to undergo at least one significant evaluation with the target audience: loneliness. 
 
 https://docs.google.com/document/d/1dAd_707JNxG4eapto_EFFgPGNaTuQUykGfEAgLfJ-rg/edit?usp=sharing
+
+# Week 7
+### User Investigation Updates
+Below is the justification and raw data of user update-related materials. 
+
+https://docs.google.com/document/d/1dC3M2s66aOH2n548BPKYfVFBeLBIR0eYxMJEbRydxWI/edit?usp=sharing
+
+### Choice of Platform
+Our team has selected Augmented reality after consulting with the potential users of the concept. We collected their most used device and platforms to retrieve trending news, videos, and articles. It was found that most middle-aged users prefer website forms of information on their mobile devices. To increase sociality and mobility, our team has chosen to include augmented reality to portray the atmosphere of the user connecting to society while adopting a healthy diet. Augmented reality can be used in many scenarios, such as to assist or teach the user how to cook a particular recipe, to accompany the user while the user is dining, etc. 
+
+# Week 8
+
