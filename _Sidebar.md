@@ -1,7 +1,7 @@
 # Table of Contents
 [Summary](./)
 
-[Design Process](./)
+[Design Process Documentation](./)
 
 [Member Contribution](./)
 
