@@ -13,19 +13,19 @@ Research on health. diet, internet, and smartphone in middle-aged
 https://docs.google.com/document/d/1MOSc8tiCAUmJVW5mZnnWcokze-TqdI3BG-66dHnGc7I/edit?usp=sharing 
 
 ### Insights
-**From research**
+**From Research**
 * A standardized healthy diet can significantly reduce mortality in older adults [1], and meanwhile, diet is one of the external factors leading to immune degeneration [2].
 * A diet of loving fatty and high-salted food is more likely to increase the risk of death from diabetes and coronary heart disease [7].
 * A decrease in food intake can psychologically lead to a lack of motivation to eat [6].
 * Some older adults have specific dietary needs, but they often receive health scams and misinformation [3].
 * The number of people using smartphones from 45-65 is increasing over time [4]. They mainly focus on looking for updated information and communication functions [5].
 
-**From interview**
+**From Interview**
 ![1](https://user-images.githubusercontent.com/91201620/195045965-584219a2-1df1-4ed1-a882-2be41803f82a.png)
-* Negative effects of aging
+* Negative Effects of Aging
 Chronic diseases that middle-aged people are generally likely to get include hypertension, coronary heart disease, etc. Metabolic problems are mainly caused by the degeneration of organ functions and the nutrients consumed are not well absorbed. For example, glucose that is not fully absorbed can lead to diabetes. Degeneration of digestive function results in poor and unbalanced absorption of nutrients. In addition, decreased taste and chewing ability leads to fewer food choices and lower intake.
 
-* Unhealthy lifestyle
+* Unhealthy Lifestyle
 Fast food is now a source of diet for many people, but some unhealthy food and high sodium diets will bring a heavy burden on the body. Therefore, more nutritious recipes for the target audience are required. Some people also make an excessive amount of food resulting in them consuming it after expiry. However, these foods are often the most perishable. Moreover, the decline in physical function and disease makes it difficult for some people to maintain daily exercise, and lack of exercise will also negatively affect eating habits.
 
 **Other Minor Insights**
