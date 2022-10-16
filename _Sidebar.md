@@ -1,6 +1,8 @@
 # Table of Contents
 [Summary](./)
+
 [Design Process](./)
+
 [Member Contribution](./)
 
 ## Documentation
