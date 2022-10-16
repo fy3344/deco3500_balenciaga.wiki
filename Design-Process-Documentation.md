@@ -4,7 +4,7 @@ The domain: Although everyone on the team has done a lot of meaningful research 
 
 The problem space: The health of the middle-aged and elderly have always been a social concern, and the diet of the middle-aged and elderly has a significant relationship with their health. Irregular or wrong diet often leads to various physical diseases in the elderly and affects their health. This is the problem that the team focuses on solving.
 
-### Research and Insights
+### User Investigation, Research, and Insights
 Research on health. diet, internet, and smartphone in middle-aged
 
 https://docs.google.com/document/d/1MOSc8tiCAUmJVW5mZnnWcokze-TqdI3BG-66dHnGc7I/edit?usp=sharing 
