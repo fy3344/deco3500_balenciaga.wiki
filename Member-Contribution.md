@@ -42,3 +42,4 @@ Unassigned
 * Contributed to interview protocols designs
 * Contributed to code-based prototype
 * Contributed to Wiki page & GitHub Repo
+* Contributed to the evaluations design and analysis
