@@ -1,5 +1,4 @@
 # Week 5 References
-## Reference
 [1]A. Trichopoulou et al., "Diet and overall survival in elderly people", BMJ, vol. 311, no. 7018, pp. 1457-1460, 1995. Available: 10.1136/bmj.311.7018.1457 [Accessed 31 August 2022].
 
 [2]G. Wick and B. Grubeck-Loebenstein, "Primary and secondary alterations of immune reactivity in the elderly: impact of dietary factors and disease", Immunological Reviews, vol. 160, no. 1, pp. 171-184, 1997. Available: 10.1111/j.1600-065x.1997.tb01037.x [Accessed 31 August 2022]. 
