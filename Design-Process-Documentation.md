@@ -90,7 +90,16 @@ The initial prototype was then produced in Adobe XD after noting the specificati
 ![PT1 - Record](https://user-images.githubusercontent.com/88018768/196031153-169a5f40-644f-49cc-8549-aebd9da610e4.JPG)
 
 # Week 9
-Raw data of user evaluation is provided down below. Evaluation type: time on task evaluation. 
+During the testing, we need to record the time consumed on each task and focus more on the reflection time and the behavior of the user pausing between tasks. Timely guide users to finish the task if they have any confusion.
+
+## Results
+<img width="700" height="350" alt="图片 1" src="https://user-images.githubusercontent.com/70873896/193876789-c205fd97-2192-48fc-9754-b9b9a5041bc5.png">
+
+<img width="700" height="350" alt="2" src="https://user-images.githubusercontent.com/70873896/193876821-3d2ff617-d337-4850-98d8-d13b35224cfe.png">
+
+<img width="700" height="350" alt="3" src="https://user-images.githubusercontent.com/70873896/193876836-6259adfd-d0f4-4e31-b9be-4602e18b0a4e.png">
+
+Raw data of user evaluation on the initial prototype is provided down below. Evaluation type: time on task evaluation. 
 
 https://docs.google.com/document/d/1x8WfiCNC78PCyVmrfAODx8axDQ3AWuRUnXCg3OtIsbs/edit#
 
