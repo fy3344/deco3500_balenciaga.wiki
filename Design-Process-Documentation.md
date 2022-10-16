@@ -54,20 +54,20 @@ Research about middle-aged eating and loneliness problems.
 
 https://docs.google.com/document/d/1dAd_707JNxG4eapto_EFFgPGNaTuQUykGfEAgLfJ-rg/edit?usp=sharing
 
-_**Main Features**_
+### Main Features
 
-**Daily diet record：**
+_**Daily diet record**_
 
 1. Privately clock in daily meal recipes/share community clock; Monitor daily healthy eating
 2. Calendar Record Form; Record your own life and review it in the future; Share with friends or other people to communicate with them
 
-**Diet Community: **
+_**Diet Community**_
 
 1. Search for recipes and learn how to make healthy meals: Study and develop good eating habits
 2. Divided into posts and video modules: Posts - user diet clock post with text and pictures form; Video - official recipe with text-assisted introduction
 3. Comment, Star, Be learned to do: Users can exchange eating tips; User recipes and diet posts are recorded for the number of favorites and studies; Increase social activity and sense of accomplishment
 
-**Eat together: **
+_**Eat together**_
 
 1. Match meal friends and eat together in the video (Virtual image and Augmented reality): Protect privacy; Increase social activities
 2. Eat with friends online; Increase companionship and reduce loneliness
