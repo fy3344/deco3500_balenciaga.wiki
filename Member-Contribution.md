@@ -7,8 +7,8 @@ Unassigned
 * Participated in Week 8 Stand Up & Demonstration
 * Contributed to interview protocols designs
 * Contributed to code-based prototype
-* Contributed to conference Poster
-* Contributed to Wiki page & GitHub Repo
+* Contributed to conference Poster Design
+* Contributed to Wiki page & GitHub Repo & README.md
 
 # Jescy Xu
 * Contributed to Adobe XD Prototype 1.0 and 2.0 design
@@ -29,7 +29,7 @@ Unassigned
 # Junwen Zhu
 * Participated in Week 8 Stand Up & Demonstration
 * Contributed to Adobe XD Prototype 1.0 and 2.0 design
-* Contributed to conference Poster
+* Contributed to conference Poster Content
 * Contributed to the Wiki page
 
 # Junkai Feng
@@ -41,6 +41,7 @@ Unassigned
 # Zinan Guo
 * Participated in conceptual design
 * Participated in Week 8 Stand Up & Demonstration
+* Contributed to Research
 * Contributed to interview protocols designs
 * Contributed to code-based prototype
 * Contributed to Wiki page & GitHub Repo
