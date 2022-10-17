@@ -7,5 +7,8 @@ We are a team who aims to help middle-aged audiences by providing a platform to 
 The team has considered many existing software and applications to gather more insights to form a mature and developed dietary guidance concept to help our target audience, middle-aged people. 
 
 ### Link to Prototype
+https://fy3344.github.io/Recipe/community.html
 
 ### Poster
+<img width="1191" alt="deco3500_poster" src="https://user-images.githubusercontent.com/70873896/196159056-5fa0e26a-48e6-4e7b-8e45-f51964889d49.png">
+
