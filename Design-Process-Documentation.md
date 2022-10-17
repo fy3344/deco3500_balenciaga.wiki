@@ -140,6 +140,18 @@ Users are confused about parts of the interface, such as when looking for a spec
 Even though there a lack of an edit button for the alarm clock, another way could be entering the editing status by clicking one of the alarms. Its necessity also needs to be considered.
 
 ### Heuristic Method Evaluation
+
+### Observation
+
+I could finish all the tasks smoothly.
+
+The willingness actually depends on different users. One main reason is that the middle-aged group might feel lazy to adapt to new applications. Those who live alone, probably have a stronger willingness to use it. The main features they prefer are records of nutritional intake, recipe sharing, and matching.
+
+The purpose of an alarm clock is to help users to keep a regular meal time. However, for example, if a user set 7 am as the breakfast time, they might need 15 or 30 minutes before to prepare it. Thus, it is better to have any notification or start to ring once before only 15 minutes left. However, because every phone already has a built-in alarm clock, users can actually choose not to purposely use the alarm function in the app if they only want to set an alarm clock. If the purpose of using an alarm clock is to maintain a regular mealtime, then users can actually just use the built-in alarm clock, so this feature is not really necessary in the app.
+
+When adding food eaten to calculate the daily nutritional intake, users are required to select everything from the list. It is quite time-consuming and the nutrition now is only calories, which should be considered to contain more types of nutrition.
+The whole prototype is great but some tiny detail improvements are still needed.
+
 The second set of raw data on user evaluation on the initial prototype is provided down below. Evaluation type: Heuristic Method Evaluation.
 
 https://docs.google.com/document/d/1C8c23qA9V5tYdYL3yZrBtwQBQo1IPvov/edit?usp=sharing&ouid=100065120112150723230&rtpof=true&sd=true
