@@ -102,7 +102,7 @@ In week 9, a time-on-task evaluation was conducted. During the testing, we need 
 
 The first set of raw data on user evaluation on the initial prototype is provided down below. Evaluation type: time on task evaluation. 
 
-https://docs.google.com/document/d/1x8WfiCNC78PCyVmrfAODx8axDQ3AWuRUnXCg3OtIsbs/edit#
+https://docs.google.com/document/d/1x8WfiCNC78PCyVmrfAODx8axDQ3AWuRUnXCg3OtIsbs/edit?usp=sharing
 
 ### Observation: 
 The numbers “11” and “31” in task 1 cannot be caught immediately and I cannot match the context with the above calendar quickly. The suggestion is to bold the number and add some white ticks inside the green boxes.
@@ -129,7 +129,7 @@ This version of the prototype is improved upon the recommendation and suggestion
 
 The second set of raw data on user evaluation on the initial prototype is provided down below. Evaluation type: time on task evaluation. 
 
-https://docs.google.com/document/d/1FuWZMOWom7ftOLrqooVJsDa3CKM0gevL/edit
+https://docs.google.com/document/d/1FuWZMOWom7ftOLrqooVJsDa3CKM0gevL/edit?usp=sharing&ouid=100065120112150723230&rtpof=true&sd=true
 
 ### Observation: 
 The way used to be in the first version matching video system is anonymous, and it gives me a little anxiety as I’m not sure if the person on the other side is trustworthy. In the second version, it becomes only joining or inviting friend or family member via invitation code, which make me more comfortable and freer during the video and avoid trust risks. 
@@ -142,7 +142,7 @@ Even though there a lack of an edit button for the alarm clock, another way coul
 ### Heuristic Method Evaluation
 The second set of raw data on user evaluation on the initial prototype is provided down below. Evaluation type: Heuristic Method Evaluation.
 
-https://docs.google.com/document/d/1FuWZMOWom7ftOLrqooVJsDa3CKM0gevL/edit?usp=sharing&ouid=100065120112150723230&rtpof=true&sd=true
+https://docs.google.com/document/d/1C8c23qA9V5tYdYL3yZrBtwQBQo1IPvov/edit?usp=sharing&ouid=100065120112150723230&rtpof=true&sd=true
  
 # Week 11
 ### Code-based prototype.
