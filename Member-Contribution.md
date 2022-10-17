@@ -16,6 +16,7 @@ Unassigned
 * Contributed to the Wiki page
 * Creator of kickstart video
 * Summary recorder of all wiki pages
+* Contributed to the evaluation of prototype designs
 
 # Jiaao Chu
 * Creator of user questionnaires
@@ -23,6 +24,7 @@ Unassigned
 * Contributed to affinity diagrams
 * Participated in Week 10 Stand Up & Demonstration
 * Contributed to the Wiki page
+* Contributed to the design and analysis of the evaluation
 
 # Junwen Zhu
 * Participated in Week 8 Stand Up & Demonstration
@@ -42,4 +44,4 @@ Unassigned
 * Contributed to interview protocols designs
 * Contributed to code-based prototype
 * Contributed to Wiki page & GitHub Repo
-* Contributed to the evaluations design and analysis
+* Contributed to the design and analysis of the evaluation
