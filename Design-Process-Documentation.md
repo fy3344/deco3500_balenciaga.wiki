@@ -123,10 +123,13 @@ This version of the prototype is improved upon the recommendation and suggestion
 ### Time-on-Task Evaluation 2.0
 
 ### Results
+![](https://imgur.com/p65ctnJ.png)
+![](https://imgur.com/gkjoajL.png)
+
 
 The second set of raw data on user evaluation on the initial prototype is provided down below. Evaluation type: time on task evaluation. 
 
-https://docs.google.com/document/d/13ix1ogDqZLwfpoKoum_P-z6q5L1ULquA-MqBYZ02JdY/edit?usp=sharing
+https://docs.google.com/document/d/1FuWZMOWom7ftOLrqooVJsDa3CKM0gevL/edit
 
 ### Observation: 
 
