@@ -139,6 +139,11 @@ It is better to add the number of views below each recipe in the community page 
 Users are confused about parts of the interface, such as when looking for a specific food recipe, so more guidance may need to be added in these parts.
 Even though there a lack of an edit button for the alarm clock, another way could be entering the editing status by clicking one of the alarms. Its necessity also needs to be considered.
 
+### Heuristic Method Evaluation
+The second set of raw data on user evaluation on the initial prototype is provided down below. Evaluation type: Heuristic Method Evaluation.
+
+https://docs.google.com/document/d/1FuWZMOWom7ftOLrqooVJsDa3CKM0gevL/edit?usp=sharing&ouid=100065120112150723230&rtpof=true&sd=true
+ 
 # Week 11
 ### Code-based prototype.
 The code-based prototype was developed during this week with modifications and improvements based on the second time-on-task evaluation. Most of the mentioned problems have been fixed during this final sprint and this prototype is ready for demonstration. 
