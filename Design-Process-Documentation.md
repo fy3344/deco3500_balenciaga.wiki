@@ -132,6 +132,10 @@ The second set of raw data on user evaluation on the initial prototype is provid
 https://docs.google.com/document/d/1FuWZMOWom7ftOLrqooVJsDa3CKM0gevL/edit
 
 ### Observation: 
+1. The way used to be in the first version matching video system is anonymous, and it gives me a little anxiety as I’m not sure if the person on the other side is trustworthy. In the second version, it becomes only joining or inviting friend or family member via invitation code, which make me more comfortable and freer during the video and avoid trust risks. 
+2. It is better to add the number of views below each recipe in the community page to give users some guidance. Tested user prefer the second prototype because of the position change of the navigation bar, and simplified content.
+3. Users are confused about parts of the interface, such as when looking for a specific food recipe, so more guidance may need to be added in these parts.
+Even though there a lack of an edit button for the alarm clock, another way could be entering the editing status by clicking one of the alarms. Its necessity also needs to be considered.
 
 # Week 11
 ### Code-based prototype.
