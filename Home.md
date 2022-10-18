@@ -15,3 +15,5 @@ https://fy3344.github.io/Recipe/community.html
 ### Information Sheet
 https://docs.google.com/document/d/1d1HZloKXdKzPU-ceMxt4fkzIUzK7Wwoc4KmNpbvNuFY/edit?usp=sharing
 
+### Kickstarter Video
+https://drive.google.com/file/d/1G3qHUDL9dqdO6OsBas64ycN3OvI1VMfX/view?usp=sharing
