@@ -31,6 +31,7 @@ Unassigned
 * Contributed to Adobe XD Prototype 1.0 and 2.0 design
 * Contributed to conference Poster Content
 * Contributed to the Wiki page
+* Contributed to the analysis of interview
 
 # Junkai Feng
 * Contributed to interview protocols designs
