@@ -32,6 +32,7 @@ Unassigned
 * Contributed to conference Poster Content
 * Contributed to the Wiki page
 * Contributed to the analysis of interview
+* Contributed to the Information sheet
 
 # Junkai Feng
 * Contributed to interview protocols designs
