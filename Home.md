@@ -12,3 +12,6 @@ https://fy3344.github.io/Recipe/community.html
 ### Poster
 <img width="1191" alt="deco3500_poster" src="https://user-images.githubusercontent.com/70873896/196159056-5fa0e26a-48e6-4e7b-8e45-f51964889d49.png">
 
+### Information Sheet
+https://docs.google.com/document/d/1d1HZloKXdKzPU-ceMxt4fkzIUzK7Wwoc4KmNpbvNuFY/edit?usp=sharing
+
