@@ -1,6 +1,6 @@
 # Week 5
 ### Domain and Problem Space
-The domain: Although everyone on the team has done a lot of meaningful research in domain research, after comprehensive consideration of the actual contribution to society and the difficulty of development, we decided to find a new domain. After communicating with tutors and collecting feedback, we finally decided to set the domain as Middle-aged people's social problems.
+The domain: Although everyone on the team has done a lot of meaningful research in domain research, after comprehensive consideration of the actual contribution to society and the difficulty of development, we decided to find a new domain. After communicating with tutors and collecting feedback, we finally decided to set the domain as **middle-aged care**.
 
 The problem space: The health of the middle-aged have always been a social concern, and the diet of the middle-aged people has a significant relationship with their health. Irregular or wrong diet often leads to various physical diseases in the such groups and affects their health. This is the problem that the team focuses on solving.
 
