@@ -12,7 +12,7 @@ https://fy3344.github.io/Recipe/community.html
 ### Poster
 ![poster](https://user-images.githubusercontent.com/91201620/196772749-c1aadf31-c8dc-4a74-b1b7-dba26a388b8b.png)
 
-High Quality Print PDF:https://drive.google.com/file/d/1oyRkdMiGezUHEKEMIw6SIj12QjRREJXo/view?usp=sharing
+High Quality Print PDF:https://drive.google.com/file/d/17mLnNNsmjeLuN_jHVqpc8M46PEMV6Iah/view
 
 ### Information Sheet
 https://docs.google.com/document/d/1d1HZloKXdKzPU-ceMxt4fkzIUzK7Wwoc4KmNpbvNuFY/edit?usp=sharing
