@@ -30,7 +30,7 @@ Unassigned
 * Participated in Week 10 Stand Up & Demonstration
 * Contributed to the Wiki page
 * Contributed to the evaluation of prototype
-* Contributed to the design and analysis of the evaluation results
+* Contributed to the design and analysis the evaluation results
 * Contributed to Exhibit PowerPoint design & Script Design
 
 # Junwen Zhu
@@ -58,5 +58,5 @@ Unassigned
 * Contributed to code-based prototype
 * Contributed to Wiki page & GitHub Repo
 * Contributed to the evaluation of prototype
-* Contributed to the design and analysis of the evaluation results
+* Contributed to the design and analysis the evaluation results
 * Contributed to Exhibit PowerPoint design & Script Design
