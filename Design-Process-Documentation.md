@@ -15,6 +15,7 @@ _**From Research**_
 * A decrease in food intake can psychologically lead to a lack of motivation to eat [6].
 * Some older adults have specific dietary needs, but they often receive health scams and misinformation [3].
 * The number of people using smartphones from 45-65 is increasing over time [4]. They mainly focus on looking for updated information and communication functions [5].
+* Matching can engage people in offline social meetings by adding gamification factors, providing two ways of playing, and other useful factors. [9]
 
 _**From Interview**_
 ![1](https://user-images.githubusercontent.com/91201620/195045965-584219a2-1df1-4ed1-a882-2be41803f82a.png)
