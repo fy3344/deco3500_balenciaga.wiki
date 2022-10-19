@@ -6,9 +6,11 @@ Unassigned
 * Participated in conceptual design
 * Participated in Week 8 Stand Up & Demonstration
 * Contributed to interview protocols designs
+* Contributed to user evaluation
 * Contributed to code-based prototype
 * Contributed to conference Poster Design
 * Contributed to Wiki page & GitHub Repo & README.md
+* Contributed to EXhibit PowerPoint design & Script Design
 
 # Jescy Xu
 * Contributed to Adobe XD Prototype 1.0 and 2.0 design
@@ -17,6 +19,7 @@ Unassigned
 * Creator of kickstart video
 * Summary recorder of all wiki pages
 * Contributed to the evaluation of prototype designs
+* Contributed to EXhibit PowerPoint design & Script Design
 
 # Jiaao Chu
 * Creator of user questionnaires
@@ -25,6 +28,7 @@ Unassigned
 * Participated in Week 10 Stand Up & Demonstration
 * Contributed to the Wiki page
 * Contributed to the design and analysis of the evaluation
+* Contributed to EXhibit PowerPoint design & Script Design
 
 # Junwen Zhu
 * Participated in Week 8 Stand Up & Demonstration
@@ -33,6 +37,7 @@ Unassigned
 * Contributed to the Wiki page
 * Contributed to the analysis of interview
 * Contributed to the Information sheet
+* Contributed to EXhibit PowerPoint design & Script Design
 
 # Junkai Feng
 * Contributed to interview protocols designs
@@ -48,3 +53,4 @@ Unassigned
 * Contributed to code-based prototype
 * Contributed to Wiki page & GitHub Repo
 * Contributed to the design and analysis of the evaluation
+* Contributed to EXhibit PowerPoint design & Script Design
