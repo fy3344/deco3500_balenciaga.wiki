@@ -14,3 +14,5 @@
 [7]W. Organization, Food and Agriculture Organization of the United Nations and World Health Organization, Diet, Nutrition and the Prevention of Chronic Diseases. Geneva: World Health Organization, 2003.
 
 [8]Who. int. 2022. Aging and health. [online] Available at: <https://www.who.int/zh/news-room/fact-sheets/detail/ageing-and-health> [Accessed 3 September 2022].
+
+[9]Liu, T. 2022, August 8. How to design an interactive solution to decrease loneliness for people who live in solitude? DIVA. https://www.diva-portal.org/smash/record.jsf?pid=diva2%3A1678182&amp;dswid=4943. 
