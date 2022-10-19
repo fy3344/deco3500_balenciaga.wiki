@@ -21,7 +21,7 @@ Unassigned
 * Summary recorder of all wiki pages
 * Contributed to user interview
 * Contributed to the evaluation of prototype
-* Contributed to EXhibit PowerPoint design & Script Design
+* Contributed to Exhibit PowerPoint design & Script Design
 
 # Jiaao Chu
 * Creator of user questionnaires
@@ -31,7 +31,7 @@ Unassigned
 * Contributed to the Wiki page
 * Contributed to the evaluation of prototype
 * Contributed to the design and analysis of the evaluation results
-* Contributed to EXhibit PowerPoint design & Script Design
+* Contributed to Exhibit PowerPoint design & Script Design
 
 # Junwen Zhu
 * Participated in Week 8 Stand Up & Demonstration
@@ -41,7 +41,7 @@ Unassigned
 * Contributed to the analysis of interview
 * Contributed to the evaluation of prototype
 * Contributed to the Information sheet
-* Contributed to EXhibit PowerPoint design & Script Design
+* Contributed to Exhibit PowerPoint design & Script Design
 
 # Junkai Feng
 * Contributed to interview protocols designs
@@ -59,4 +59,4 @@ Unassigned
 * Contributed to Wiki page & GitHub Repo
 * Contributed to the evaluation of prototype
 * Contributed to the design and analysis of the evaluation results
-* Contributed to EXhibit PowerPoint design & Script Design
+* Contributed to Exhibit PowerPoint design & Script Design
