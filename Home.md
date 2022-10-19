@@ -10,8 +10,7 @@ The team has considered many existing software and applications to gather more i
 https://fy3344.github.io/Recipe/community.html
 
 ### Poster
-![deco3500_poster](https://user-images.githubusercontent.com/70873896/196747419-e35ed9f5-f523-45cb-bda5-c88ffdfe89cb.png)
-
+![poster](https://user-images.githubusercontent.com/91201620/196772749-c1aadf31-c8dc-4a74-b1b7-dba26a388b8b.png)
 
 High Quality Print PDF:https://drive.google.com/file/d/1oyRkdMiGezUHEKEMIw6SIj12QjRREJXo/view?usp=sharing
 
