@@ -140,22 +140,6 @@ It is better to add the number of views below each recipe in the community page 
 Users are confused about parts of the interface, such as when looking for a specific food recipe, so more guidance may need to be added in these parts.
 Even though there a lack of an edit button for the alarm clock, another way could be entering the editing status by clicking one of the alarms. Its necessity also needs to be considered.
 
-### Heuristic Method Evaluation
-
-### Observation
-
-I could finish all the tasks smoothly.
-
-The willingness actually depends on different users. One main reason is that the middle-aged group might feel lazy to adapt to new applications. Those who live alone, probably have a stronger willingness to use it. The main features they prefer are records of nutritional intake, recipe sharing, and matching.
-
-The purpose of an alarm clock is to help users to keep a regular meal time. However, for example, if a user set 7 am as the breakfast time, they might need 15 or 30 minutes before to prepare it. Thus, it is better to have any notification or start to ring once before only 15 minutes left. However, because every phone already has a built-in alarm clock, users can actually choose not to purposely use the alarm function in the app if they only want to set an alarm clock. If the purpose of using an alarm clock is to maintain a regular mealtime, then users can actually just use the built-in alarm clock, so this feature is not really necessary in the app.
-
-When adding food eaten to calculate the daily nutritional intake, users are required to select everything from the list. It is quite time-consuming and the nutrition now is only calories, which should be considered to contain more types of nutrition.
-The whole prototype is great but some tiny detail improvements are still needed.
-
-The second set of raw data on user evaluation on the initial prototype is provided down below. Evaluation type: Heuristic Method Evaluation.
-
-https://docs.google.com/document/d/1C8c23qA9V5tYdYL3yZrBtwQBQo1IPvov/edit?usp=sharing&ouid=100065120112150723230&rtpof=true&sd=true
  
 # Week 11
 ### Code-based prototype.
@@ -165,6 +149,27 @@ The code-based prototype was developed during this week with modifications and i
 <img width="808" alt="截屏2022-10-17 14 16 11" src="https://user-images.githubusercontent.com/70873896/196102721-03579b6c-1423-4e21-a025-16b46608656e.png">
 <img width="533" alt="截屏2022-10-17 14 17 00" src="https://user-images.githubusercontent.com/70873896/196102720-81415cf4-2cd2-4a90-9bea-98d36254462f.png">
 <img width="543" alt="截屏2022-10-17 14 17 29" src="https://user-images.githubusercontent.com/70873896/196102729-ae9daba8-4138-43ba-9368-82730f0129c5.png">
+
+### Heuristic Method Evaluation
+
+### Observation
+
+* I could finish all the tasks smoothly..
+
+* The willingness actually depends on different users. One main reason is that the middle-aged group might feel lazy to adapt to new applications. Those who live alone, probably have a stronger willingness to use it. The main features they prefer are records of nutritional intake, recipe sharing, and matching.
+* The purpose of an alarm clock is to help users to keep a regular meal time. However, for example, if a user set 7 am as the breakfast time, they might need 15 or 30 minutes before to prepare it. Thus, it is better to have any notification or start to ring once before only 15 minutes left. However, because every phone already has a built-in alarm clock, users can actually choose not to purposely use the alarm function in the app if they only want to set an alarm clock. If the purpose of using an alarm clock is to maintain a regular mealtime, then users can actually just use the built-in alarm clock, so this feature is not really necessary in the app.
+
+* When adding food eaten to calculate the daily nutritional intake, users are required to select everything from the list. It is quite time-consuming and the nutrition now is only calories, which should be considered to contain more types of nutrition.
+
+* The current matching system only achieves video communication, but it is not always convenient to take a video call. Private messaging function could be considered to allow them to do the daily simple conversation through the app. Message is not only with families and friends, but also with any other poster you like. Ethical issues and message rules need further thought.
+
+* Add the function of sharing diet. Users can share the daily diet record to their family or friends, which can increase the interactivity and sociality among users. It is also a way to promote sharing of life and enrich your diet choices.
+* The whole prototype is great but some tiny detail improvements are still needed.
+
+
+The second set of raw data on user evaluation on the initial prototype is provided down below. Evaluation type: Heuristic Method Evaluation.
+
+https://docs.google.com/document/d/1C8c23qA9V5tYdYL3yZrBtwQBQo1IPvov/edit?usp=sharing&ouid=100065120112150723230&rtpof=true&sd=true
 
 
 
